@@ -1,0 +1,13 @@
+{
+  "name": "les-ateliers-blancs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs --production",
+    "build:preview": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,12 @@
+.DS_Store
+/dist/
+/docs/private/
+/docs/**/*.pdf
+
+.openai/
+.env*
+node_modules/
+share/
+assets/*
+!assets/b1/
+__MACOSX/

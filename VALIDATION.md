@@ -1,0 +1,28 @@
+# Validation — 30 November 2026
+
+- Static production build and local preview build pass.
+- Node syntax checks pass for main.js, property.js and build.mjs.
+- All internal anchor targets exist and IDs are unique.
+- All referenced local assets and gallery photos exist.
+- New brand, copy, charges, contact addresses, domain metadata and site plan are present.
+- No original PDFs or private notes in deployment output.
+- Production indexing/robots/sitemap validated; local preview remains noindex.
+- Desktop browser inspected: hero and contact layouts, no horizontal overflow, both mailto addresses, gallery open/next/close and opt-in map activation.
+- Map source activates correctly; external Google Maps rendering is subject to network availability and was not verified as fully rendered in the remote browser.
+- Mobile responsive CSS retained and extended for new sections; an actual mobile-device/browser QA pass has not been performed.
+- No GitHub push, Cloudflare deployment or DNS change performed.
+
+Open content items: parking count, property-tax amount, final publisher/legal details. Owner email spelling retained exactly as supplied.
+
+## Photo correction
+
+The site now uses exactly the nine photographs in assets/b1 (five interiors, four exteriors). All old exported photos were removed from public and deployment output. Source bytes are copied unchanged and checked by SHA-256. The gallery includes all nine files. Hero and inline sections use this same source set. The site-plan document is retained separately.
+
+## Actual floor-plan replacement
+
+The prior simplified SVG diagram was replaced with the supplied actual plan. plan-etage.svg embeds the original PNG bytes and overlays only x=580–775, y=425–475 with the original cyan background (#c6ffff), covering BUREAUX FOGG II / R+3. No geometry, linework or other annotations were redrawn. Stale simplified-plan wording and date were removed.
+
+
+Two-plan preview update: the former single floor-plan asset is replaced by the two new original PNGs (overview and stair/sanitary detail), copied without modification. They are adjacent on desktop, stacked on narrow screens, and open in a viewport-filling accessible dialog with previous/next, Escape/close and original-pixel-size scrolling. The two-plan preview was accepted and is included in this release.
+
+Final viewer checks: both plan cards open their corresponding original PNGs; detail viewer fills the browser viewport; original-size zoom renders 1600 source pixels at 1600 CSS pixels; close controls work. Build and JavaScript syntax checks pass.
