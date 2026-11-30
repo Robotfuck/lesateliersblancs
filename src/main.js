@@ -69,12 +69,7 @@ document.querySelectorAll("[data-google-maps-link]").forEach((link) => {
   link.href = property.location.googleMapsUrl;
 });
 const googleMap = document.querySelector("#google-map");
-document.querySelector("#load-map")?.addEventListener("click", () => {
-  if (!googleMap) return;
-  googleMap.src = property.location.googleMapsEmbedUrl;
-  googleMap.hidden = false;
-  document.querySelector("#map-placeholder")?.remove();
-});
+if (googleMap) googleMap.src = property.location.googleMapsEmbedUrl;
 
 gallery?.addEventListener("click", (event) => {
   const button = event.target.closest("[data-photo-index]");

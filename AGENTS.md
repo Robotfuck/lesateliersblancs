@@ -6,9 +6,9 @@
 - Financial and technical data live in src/property.js. Charges: 41 € HT/m²/year. Rent: 180 € HT HC/m²/year. Parking: 1,080 € HT/place/year; count unknown. Deposit: 3 months HT HC. Quarterly advance payments, VAT, annual ILAT and separate use-dependent office tax retained from earlier supplied facts. Property-tax amount remains unconfirmed.
 - Brand Les Ateliers Blancs; domain lesateliersblancs.com. Owner names and two direct contact email addresses are supplied by the user. Preserve email spelling exactly.
 - Never expose original financing PDFs or internal notes. public/images/plan-du-site.webp is the approved-scope visitor-facing rendered layout excerpt.
-- Keep Google Maps opt-in. Direct mail links only; no form backend or analytics.
+- The footer Google Maps iframe loads automatically as it approaches the viewport; keep its third-party data disclosure accurate. Direct mail links only; no form backend or analytics.
 - Build local preview: node scripts/build.mjs. Production for GitHub/Cloudflare Pages: node scripts/build.mjs --production; output dist.
-- Do not publish or modify live DNS unless the user explicitly authorizes that action. The user plans to upload the release to GitHub and import it into Cloudflare themselves.
+- Do not modify DNS or hosting settings unless explicitly authorized. The user has explicitly requested direct GitHub commits for the current annotation changes; a push to the production branch may trigger the repository’s existing deployment automation.
 
 - Photos: use every photo from assets/b1 and no others. Copy source bytes unchanged at build time. The hero, inline photos and gallery must all use /images/b1/. Preserve the site-plan document separately.
 

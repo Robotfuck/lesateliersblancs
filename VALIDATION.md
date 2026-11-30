@@ -1,4 +1,6 @@
-# Validation — 30 November 2026
+# Validation history
+
+## Previous snapshot — 30 November 2026
 
 - Static production build and local preview build pass.
 - Node syntax checks pass for main.js, property.js and build.mjs.
@@ -10,7 +12,7 @@
 - Desktop browser inspected: hero and contact layouts, no horizontal overflow, both mailto addresses, gallery open/next/close and opt-in map activation.
 - Map source activates correctly; external Google Maps rendering is subject to network availability and was not verified as fully rendered in the remote browser.
 - Mobile responsive CSS retained and extended for new sections; an actual mobile-device/browser QA pass has not been performed.
-- No GitHub push, Cloudflare deployment or DNS change performed.
+- No GitHub push, Cloudflare deployment or DNS change was performed as of this previous snapshot.
 
 Open content items: parking count, property-tax amount, final publisher/legal details. Owner email spelling retained exactly as supplied.
 
@@ -26,3 +28,11 @@ The prior simplified SVG diagram was replaced with the supplied actual plan. pla
 Two-plan preview update: the former single floor-plan asset is replaced by the two new original PNGs (overview and stair/sanitary detail), copied without modification. They are adjacent on desktop, stacked on narrow screens, and open in a viewport-filling accessible dialog with previous/next, Escape/close and original-pixel-size scrolling. The two-plan preview was accepted and is included in this release.
 
 Final viewer checks: both plan cards open their corresponding original PNGs; detail viewer fills the browser viewport; original-size zoom renders 1600 source pixels at 1600 CSS pixels; close controls work. Build and JavaScript syntax checks pass.
+
+
+## Live-site annotation update — 30 November 2026
+
+- Updated the hero status label, removed the repeated “lumineux” from the intro strip, and changed the highlights title to “POINTS FORTS”.
+- The footer Google Maps iframe now loads automatically as it approaches the viewport; its third-party data disclosure reflects the automatic load.
+- The user requested a direct commit to GitHub `main` for these changes. No DNS or hosting settings are changed.
+- No additional build or browser verification was run for this update.

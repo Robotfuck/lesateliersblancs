@@ -436,9 +436,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--rust); outline-
 .owner-email { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 0; border-bottom: 1px solid var(--line); font-size: clamp(14px,1.5vw,20px); text-decoration: none; overflow-wrap: anywhere; }
 .owner-email:hover { color: var(--rust); }
 .contact-note { margin-top: 28px; font-size: 12px; color: var(--muted); }
-.map-placeholder { min-height: 340px; padding: 50px 25px; display: grid; place-content: center; justify-items: center; gap: 18px; text-align: center; }
-.map-placeholder p { margin: 0; }
-.map-placeholder .small-copy { max-width: 420px; }
 @media(max-width:1000px) and (min-width:701px) { .header-inner { padding: 0 22px; } .main-nav { gap: 13px; } .main-nav a { font-size: 9px; } .main-nav .nav-cta { padding: 12px; } .wordmark-detail span:first-child { font-size: 10px; } }
 @media(max-width:700px) { .hero-subtitle { font-size: 21px; } .wordmark-detail span:first-child { font-size: 10px; } .presentation-details { text-align: left; font-size: 13px; } .highlights-grid { grid-template-columns: 1fr; } .highlights-grid li { padding: 17px 0; } .highlights-section,.site-plan-section { padding-top: 70px; padding-bottom: 70px; } .contact-card h3 { font-size: 27px; } }
 
