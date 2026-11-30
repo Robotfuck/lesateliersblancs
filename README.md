@@ -55,3 +55,4 @@ The live site is at https://lesateliersblancs.com/. Confirm the parking count, p
 
 
 Two-plan preview update: the former single floor-plan asset is replaced by the two new original PNGs (overview and stair/sanitary detail), copied without modification. They are adjacent on desktop, stacked on narrow screens, and open in a viewport-filling accessible dialog with previous/next, Escape/close and original-pixel-size scrolling. The two-plan preview was accepted and is included in this release.
+
