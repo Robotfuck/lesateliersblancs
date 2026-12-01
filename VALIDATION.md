@@ -79,3 +79,9 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 - Removed repeated presentation details and the plan section’s explanatory sentence.
 - Removed the separate site section and its navigation link. The exterior photograph was already included in the Photos gallery.
 - No build or browser verification was run for this update.
+
+
+## Section order adjustment — 1 December 2026
+
+- Moved Conditions directly after Caractéristiques and before Photos, and reordered the matching navigation links.
+- No build or browser verification was run for this update.
