@@ -71,3 +71,11 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 - Replaced decorative arrows in the Points forts list with round bullets.
 - Removed the redundant plan-section contact button.
 - No build or browser verification was run for this update.
+
+
+## Hero copy and section simplification — 1 December 2026
+
+- Replaced the hero description with the final property copy supplied by the owner and split the short headline across two lines.
+- Removed repeated presentation details and the plan section’s explanatory sentence.
+- Removed the separate site section and its navigation link. The exterior photograph was already included in the Photos gallery.
+- No build or browser verification was run for this update.
