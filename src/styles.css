@@ -459,7 +459,16 @@ h2.section-title { font-size: clamp(2rem, 3.4vw, 3.4rem); line-height: 1.12; fon
 .contact-card { display: flex; flex-direction: column; }
 .contact-card .contact-note { order: -1; }
 .map-heading > div > p:last-child, .map-disclosure, .floor-plan-card figcaption { font-size: .9rem; }
+.map-heading > div > p:last-child { color: var(--rust); font-size: calc(.9rem + 2pt); font-weight: 700; }
 @media (max-width: 700px) {
+  .hero { gap: 0; }
+  .hero-copy { display: contents; }
+  .hero-copy > .eyebrow { order: 0; }
+  .hero-copy > h1 { order: 1; }
+  .hero-copy > .hero-subtitle { order: 2; }
+  .hero-visual { order: 3; margin-top: 8px; margin-bottom: 32px; }
+  .hero-copy > .hero-intro { order: 4; }
+  .hero-copy > .hero-actions { order: 5; }
   h1 { font-size: clamp(2.4rem, 10vw, 3.4rem); }
   h2.section-title { font-size: clamp(2rem, 8vw, 2.8rem); }
   .hero-intro { font-size: 1rem; }
