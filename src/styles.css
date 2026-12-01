@@ -155,7 +155,7 @@ h2.section-title { font-size: clamp(48px, 6.2vw, 90px); line-height: .98; text-t
 .plan-figure figcaption { min-height: 41px; padding: 11px 16px; display: flex; justify-content: space-between; gap: 15px; border-top: 1px solid rgba(32, 58, 50, .18); color: #5c6b5f; font-size: 8px; letter-spacing: .08em; text-transform: uppercase; }
 
 .site-section { padding-top: clamp(100px, 13vw, 170px); padding-bottom: 120px; }
-.site-heading { width: min(100%, 1100px); margin: 0 auto 45px; text-align: left; }
+.site-heading { width: 100%; margin: 0 0 45px; text-align: left; }
 .site-heading h2 { max-width: 790px; }
 .site-heading > p:last-child { max-width: 700px; margin: 0; color: #5e635c; font-size: 13px; line-height: 1.8; }
 .site-image-wrap { position: relative; width: min(100%, 1100px); height: clamp(360px, 58vw, 670px); margin: auto; overflow: hidden; background: var(--paper-deep); }
@@ -172,7 +172,7 @@ h2.section-title { font-size: clamp(48px, 6.2vw, 90px); line-height: .98; text-t
 .site-plan-figure figcaption { padding: 18px 24px; color: var(--muted); font-size: 11px; line-height: 1.6; border-top: 1px solid var(--line); }
 
 .terms-section { padding: 110px 0 120px; background: var(--paper); }
-.terms-heading { width: min(100%, 1360px); margin: 0 auto 45px; }
+.terms-heading { width: 100%; margin: 0 0 45px; }
 .terms-heading h2 { max-width: 800px; }
 .terms-layout { display: grid; grid-template-columns: minmax(260px, .78fr) minmax(0, 1.22fr); align-items: start; gap: clamp(30px, 6vw, 92px); }
 .terms-summary { padding: clamp(25px, 3vw, 40px); color: var(--white); background: var(--green); }

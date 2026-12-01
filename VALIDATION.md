@@ -58,3 +58,9 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 - Moved the divisibility copy under the presentation subtitle and removed its redundant contact link.
 - Left-aligned the ERP and parking notes and removed number/slash prefixes from section headings while keeping the divider rules.
 - No build or browser verification was run for this update.
+
+
+## Heading alignment correction — 1 December 2026
+
+- Removed the extra centered max-width inset from the Le site and Conditions heading wrappers so both align to the common page content edge.
+- No build or browser verification was run for this update.
