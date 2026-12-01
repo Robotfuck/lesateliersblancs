@@ -64,3 +64,10 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 
 - Removed the extra centered max-width inset from the Le site and Conditions heading wrappers so both align to the common page content edge.
 - No build or browser verification was run for this update.
+
+
+## Points forts and plan CTA update — 1 December 2026
+
+- Replaced decorative arrows in the Points forts list with round bullets.
+- Removed the redundant plan-section contact button.
+- No build or browser verification was run for this update.

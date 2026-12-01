@@ -398,8 +398,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--rust); outline-
 .highlights-section { padding-top: 80px; padding-bottom: 95px; background: var(--paper-deep); }
 .highlights-section .section-heading { margin-bottom: 38px; }
 .highlights-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); max-width: 1270px; margin: 0 auto; padding: 0; list-style: none; }
-.highlights-grid li { display: flex; gap: 14px; align-items: baseline; padding: 23px 22px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.7; }
-.highlights-grid li span { color: var(--rust); }
+.highlights-grid li { display: flex; gap: 14px; align-items: flex-start; padding: 23px 22px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.7; }
+.highlights-grid li::before { content: ""; width: 6px; height: 6px; flex: 0 0 6px; margin-top: .7em; border-radius: 50%; background: var(--rust); }
 .contact-card h3 { margin: 0 0 10px; font: 31px/1.3 var(--serif); }
 .contact-card > p { line-height: 1.7; }
 .owner-email { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 22px 0; border-bottom: 1px solid var(--line); font-size: clamp(14px,1.5vw,20px); text-decoration: none; overflow-wrap: anywhere; }
