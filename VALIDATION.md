@@ -51,3 +51,10 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 - Applied the hero title’s serif family and responsive size to section headings, aligned them left, and restored a short rust separator line before each.
 - Changed numbered headings to sentence case, standardized the floor-plan heading as “03 / Plan du plateau,” and numbered Contact “06 / Contact.”
 - No build or browser verification was run for this update.
+
+
+## Presentation section refinement — 1 December 2026
+
+- Moved the divisibility copy under the presentation subtitle and removed its redundant contact link.
+- Left-aligned the ERP and parking notes and removed number/slash prefixes from section headings while keeping the divider rules.
+- No build or browser verification was run for this update.
