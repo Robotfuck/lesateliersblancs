@@ -44,3 +44,10 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 - Removed the standalone Situation section and navigation link; folded the site-plan description and image into Le Site, while retaining the embedded footer map.
 - Removed duplicate contact labeling and the financial footnote. Charges remain listed as a standard row in the financial-terms table.
 - No build or browser verification was run for this update.
+
+
+## Heading style revision — 1 December 2026
+
+- Applied the hero title’s serif family and responsive size to section headings, aligned them left, and restored a short rust separator line before each.
+- Changed numbered headings to sentence case, standardized the floor-plan heading as “03 / Plan du plateau,” and numbered Contact “06 / Contact.”
+- No build or browser verification was run for this update.
