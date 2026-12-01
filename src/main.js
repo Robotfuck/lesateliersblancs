@@ -13,7 +13,6 @@ function renderGallery() {
   gallery.innerHTML = photos.map((photo, index) => `
     <button class="gallery-card" type="button" data-photo-index="${index}" aria-label="Agrandir la photographie : ${photo.alt}">
       <img src="${photo.src}" alt="${photo.alt}" width="${photo.width}" height="${photo.height}" loading="lazy" />
-      <span class="gallery-caption"><span>${photo.caption}</span><span>${String(index + 1).padStart(2, "0")}</span></span>
     </button>
   `).join("");
 }
@@ -102,9 +101,9 @@ navigation?.querySelectorAll("a").forEach((link) => link.addEventListener("click
 }));
 
 const statusCopy = {
-  available: { short: "Disponible", availability: "À louer", listing: "Bureaux à louer", sentence: "B1 est disponible" },
-  reserved: { short: "Sous option", availability: "Sous option", listing: "Disponibilité à confirmer", sentence: "La disponibilité de B1 évolue" },
-  rented: { short: "Loué", availability: "Loué", listing: "B1 loué", sentence: "B1 n’est plus disponible" },
+  available: { short: "Disponible", availability: "À louer", listing: "Bureaux à louer", sentence: "Le plateau est disponible" },
+  reserved: { short: "Sous option", availability: "Sous option", listing: "Disponibilité à confirmer", sentence: "La disponibilité du plateau évolue" },
+  rented: { short: "Loué", availability: "Loué", listing: "Plateau loué", sentence: "Le plateau n’est plus disponible" },
 };
 const copy = statusCopy[property.status] ?? statusCopy.reserved;
 document.querySelectorAll(".availability-label").forEach((label) => {
@@ -116,14 +115,14 @@ if (property.status !== "available") {
   document.querySelectorAll('a[href="#conditions"]').forEach((link) => { link.hidden = true; });
   const title = document.querySelector("#hero-title");
   const intro = document.querySelector(".hero-intro");
-  if (title) title.textContent = property.status === "rented" ? "B1 a trouvé son locataire." : "La disponibilité de B1 évolue.";
-  if (intro) intro.textContent = property.status === "rented" ? "Le plateau de bureaux B1 au 19 rue de la Gare à Cachan n’est plus disponible à la location." : "La disponibilité du plateau B1 au 19 rue de la Gare à Cachan est en cours de confirmation.";
-  document.title = property.status === "rented" ? "B1 loué — Cachan, 19 rue de la Gare" : "Disponibilité à confirmer — B1, Cachan";
-  const description = property.status === "rented" ? "Le plateau B1 au 19 rue de la Gare à Cachan n’est plus disponible à la location." : "La disponibilité du plateau B1 au 19 rue de la Gare à Cachan est en cours de confirmation.";
+  if (title) title.textContent = property.status === "rented" ? "Le plateau a trouvé son locataire." : "La disponibilité du plateau évolue.";
+  if (intro) intro.textContent = property.status === "rented" ? "Le plateau de bureaux au 19 rue de la Gare à Cachan n’est plus disponible à la location." : "La disponibilité du plateau au 19 rue de la Gare à Cachan est en cours de confirmation.";
+  document.title = property.status === "rented" ? "Plateau loué — Cachan, 19 rue de la Gare" : "Disponibilité à confirmer — Cachan";
+  const description = property.status === "rented" ? "Le plateau au 19 rue de la Gare à Cachan n’est plus disponible à la location." : "La disponibilité du plateau au 19 rue de la Gare à Cachan est en cours de confirmation.";
   document.querySelector('meta[name="description"]')?.setAttribute("content", description);
   document.querySelector('meta[property="og:title"]')?.setAttribute("content", document.title);
   document.querySelector('meta[property="og:description"]')?.setAttribute("content", description);
-  document.querySelector(".hero-stamp")?.setAttribute("aria-label", property.status === "rented" ? "B1, loué" : "B1, disponibilité à confirmer");
+  document.querySelector(".hero-stamp")?.setAttribute("aria-label", property.status === "rented" ? "Plateau loué" : "Disponibilité du plateau à confirmer");
   const contact = document.querySelector("#contact");
   if (contact) contact.hidden = true;
   const conditions = document.querySelector("#conditions");

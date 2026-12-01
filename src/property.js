@@ -34,7 +34,6 @@ export const property = {
     { label: "Taxe annuelle sur les bureaux", value: "5,95 € HT / m² / an, selon l’utilisation" },
     { label: "Stationnement", value: "1 080 € HT / place / an ; nombre de places à préciser" },
     { label: "Charges locatives", value: "41 € HT / m² / an" },
-    { label: "Taxe foncière", value: "Montant à confirmer" },
   ],
   location: {
     googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=19%20Rue%20de%20la%20Gare%2C%2094230%20Cachan",
@@ -48,43 +47,43 @@ export const property = {
   },
   hero: {
   "src": "/images/b1/B1-Sunny-Interior-5.jpg",
-  "alt": "Vue verticale du plateau B1, avec fenêtres à droite et plafond à structure apparente.",
+  "alt": "Vue verticale du plateau, avec fenêtres à droite et plafond à structure apparente.",
   "width": 1512,
   "height": 2016
 },
   photos: [
   {
     "src": "/images/b1/B1-Sunny-Interior-1.jpg",
-    "alt": "Vue intérieure du plateau B1 face aux baies vitrées, avec structure et réseaux apparents.",
+    "alt": "Vue intérieure du plateau face aux baies vitrées, avec structure et réseaux apparents.",
     "caption": "Les grandes baies vitrées",
     "width": 1936,
     "height": 1296
   },
   {
     "src": "/images/b1/B1-Sunny-Interior-2.jpg",
-    "alt": "Vue du plateau B1 avec fenêtres à droite et portes vertes à gauche.",
+    "alt": "Vue du plateau avec fenêtres à droite et portes vertes à gauche.",
     "caption": "Le plateau, côté fenêtres",
     "width": 1936,
     "height": 1296
   },
   {
     "src": "/images/b1/B1-Sunny-Interior-3.jpg",
-    "alt": "Vue du plateau B1 avec fenêtres à gauche et portes vertes à droite.",
+    "alt": "Vue du plateau avec fenêtres à gauche et portes vertes à droite.",
     "caption": "Un espace lumineux et ouvert",
     "width": 1936,
     "height": 1296
   },
   {
     "src": "/images/b1/B1-Sunny-Interior-4.jpg",
-    "alt": "Vue intérieure du plateau B1 le long des baies vitrées.",
+    "alt": "Vue intérieure du plateau le long des baies vitrées.",
     "caption": "La lumière naturelle",
     "width": 1936,
     "height": 1296
   },
   {
     "src": "/images/b1/B1-Sunny-Interior-5.jpg",
-    "alt": "Vue verticale du plateau B1, avec fenêtres à droite et plafond à structure apparente.",
-    "caption": "Le plateau B1",
+    "alt": "Vue verticale du plateau, avec fenêtres à droite et plafond à structure apparente.",
+    "caption": "Le plateau",
     "width": 1512,
     "height": 2016
   },
@@ -120,7 +119,7 @@ export const property = {
 };
 
 export const statusLabel = {
-  available: "B1 disponible",
-  reserved: "B1 sous option",
-  rented: "B1 loué",
-}[property.status] ?? "B1 — disponibilité à confirmer";
+  available: "Disponible",
+  reserved: "Sous option",
+  rented: "Loué",
+}[property.status] ?? "Disponibilité à confirmer";

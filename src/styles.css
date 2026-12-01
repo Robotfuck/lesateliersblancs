@@ -438,3 +438,41 @@ body:has(.plan-viewer[open]) { overflow: hidden; }
 .plan-viewer.is-zoomed .plan-viewer-stage img { width: auto; height: auto; max-width: none; object-fit: initial; }
 .plan-viewer-footer { font-size: 13px; }
 @media(max-width:700px) { .floor-plans-grid { grid-template-columns: minmax(0,1fr); gap: 20px; } .floor-plan-card figcaption { font-size: 10px; } .plan-viewer-toolbar { align-items: flex-start; flex-wrap: wrap; padding: 14px; } .plan-viewer-toolbar p { font-size: 13px; } .plan-viewer button { font-size: 12px; padding: 10px 12px; } .plan-viewer-stage { padding: 8px; } .plan-viewer-footer { padding: 14px; } }
+
+/* A quieter hierarchy that keeps the property information easy to read. */
+:root { --serif: "Arial", "Helvetica Neue", sans-serif; --sans: "Arial", "Helvetica Neue", sans-serif; }
+h1 { font-size: clamp(2.5rem, 4.3vw, 4.2rem); line-height: 1.08; letter-spacing: -.035em; font-weight: 600; }
+h1 em { display: inline-block; padding: .02em .16em .08em; color: #fff; background: var(--green); font-style: normal; }
+h2.section-title { font-size: clamp(2rem, 3.4vw, 3.4rem); line-height: 1.12; font-weight: 600; letter-spacing: -.025em; }
+.hero { align-items: start; }
+.hero-copy { max-width: 650px; }
+.hero-intro { max-width: 600px; font-size: 1rem; line-height: 1.65; }
+.hero-intro p { margin: 0 0 .85em; }
+.hero-subtitle { font: 600 clamp(1.2rem, 1.8vw, 1.5rem)/1.4 var(--sans); }
+.hero-actions { margin-top: 24px; }
+.main-nav a, .button, .text-link { font-size: .85rem; }
+.highlights-grid li, .terms-table th, .terms-table td, .site-heading > p:last-child, .plan-copy > p:not(.eyebrow), .contact-heading > p:last-child { font-size: 1rem; }
+.terms-layout { display: block; }
+.terms-table-wrap { max-width: 950px; }
+.gallery-card::after { display: none; }
+.contact-card .contact-note { margin: 0 0 24px; font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.contact-card { display: flex; flex-direction: column; }
+.contact-card .contact-note { order: -1; }
+.map-heading > div > p:last-child, .map-disclosure, .floor-plan-card figcaption { font-size: .9rem; }
+@media (max-width: 700px) {
+  h1 { font-size: clamp(2.4rem, 10vw, 3.4rem); }
+  h2.section-title { font-size: clamp(2rem, 8vw, 2.8rem); }
+  .hero-intro { font-size: 1rem; }
+  .hero-subtitle { font-size: 1.2rem; }
+  .main-nav a, .button, .text-link { font-size: .85rem; }
+  .terms-table th, .terms-table td { font-size: 1rem; }
+  .highlights-grid li, .site-heading > p:last-child, .plan-copy > p:not(.eyebrow), .contact-heading > p:last-child { font-size: 1rem; }
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  .menu-toggle { display: inline-flex; align-items: center; gap: 10px; padding: 10px; border: 0; color: var(--ink); background: transparent; font-size: .85rem; text-transform: uppercase; }
+  .menu-icon { width: 19px; display: grid; gap: 5px; }
+  .menu-icon i { height: 1px; background: var(--ink); }
+  .main-nav { position: absolute; top: var(--header-height); right: 0; left: 0; padding: 8px var(--page-pad) 22px; display: none; align-items: stretch; gap: 0; border-bottom: 1px solid var(--line); background: var(--paper); }
+  .main-nav.is-open { display: flex; flex-direction: column; }
+  .main-nav a, .main-nav .nav-cta { padding: 14px 0; border: 0; border-bottom: 1px solid var(--line); font-size: .85rem; }
+}
