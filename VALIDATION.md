@@ -36,3 +36,11 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 - The footer Google Maps iframe now loads automatically as it approaches the viewport; its third-party data disclosure reflects the automatic load.
 - The user requested a direct commit to GitHub `main` for these changes. No DNS or hosting settings are changed.
 - No additional build or browser verification was run for this update.
+
+
+## Live-site annotation update — 1 December 2026
+
+- Simplified the presentation, photo, floor-plan, site, conditions and contact headings and copy per the owner’s annotations.
+- Removed the standalone Situation section and navigation link; folded the site-plan description and image into Le Site, while retaining the embedded footer map.
+- Removed duplicate contact labeling and the financial footnote. Charges remain listed as a standard row in the financial-terms table.
+- No build or browser verification was run for this update.

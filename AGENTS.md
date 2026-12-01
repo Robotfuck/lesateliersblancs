@@ -8,7 +8,7 @@
 - Never expose original financing PDFs or internal notes. public/images/plan-du-site.webp is the approved-scope visitor-facing rendered layout excerpt.
 - The footer Google Maps iframe loads automatically as it approaches the viewport; keep its third-party data disclosure accurate. Direct mail links only; no form backend or analytics.
 - Build local preview: node scripts/build.mjs. Production for GitHub/Cloudflare Pages: node scripts/build.mjs --production; output dist.
-- Do not modify DNS or hosting settings unless explicitly authorized. The user has explicitly requested direct GitHub commits for the current annotation changes; a push to the production branch may trigger the repository’s existing deployment automation.
+- Do not modify DNS or hosting settings unless explicitly authorized. The user has explicitly requested direct GitHub commits for annotation changes; a push to the production branch may trigger the repository’s existing deployment automation.
 
 - Photos: use every photo from assets/b1 and no others. Copy source bytes unchanged at build time. The hero, inline photos and gallery must all use /images/b1/. Preserve the site-plan document separately.
 
