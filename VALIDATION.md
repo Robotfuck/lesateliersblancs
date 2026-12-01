@@ -85,3 +85,10 @@ Final viewer checks: both plan cards open their corresponding original PNGs; det
 
 - Moved Conditions directly after Caractéristiques and before Photos, and reordered the matching navigation links.
 - No build or browser verification was run for this update.
+
+
+## Hero copy update — 1 December 2026
+
+- Replaced the hero body copy and changed its descriptor to “Local professionnel à louer.”
+- Used 281 m² after the user corrected the supplied 181 m² typo; standardized the station name as Arcueil-Cachan.
+- No build or browser verification was run for this update.
