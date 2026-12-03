@@ -47,46 +47,39 @@ export const property = {
     privacyNoticeApproved: false,
   },
   hero: {
-  "src": "/images/b1/B1-Sunny-Interior-5.jpg",
-  "alt": "Vue verticale du plateau, avec fenêtres à droite et plafond à structure apparente.",
-  "width": 1512,
-  "height": 2016
-},
+    "src": "/images/b1/B1-Interior-White-3.jpg",
+    "alt": "Vue du plateau avec fenêtres à droite et portes vertes à gauche.",
+    "width": 1536,
+    "height": 1024
+  },
   photos: [
   {
-    "src": "/images/b1/B1-Sunny-Interior-1.jpg",
-    "alt": "Vue intérieure du plateau face aux baies vitrées, avec structure et réseaux apparents.",
+    "src": "/images/b1/B1-Interior-White-1.jpg",
+    "alt": "Vue du plateau lumineux avec plusieurs fenêtres sur la gauche.",
     "caption": "Les grandes baies vitrées",
-    "width": 1936,
-    "height": 1296
+    "width": 1535,
+    "height": 1025
   },
   {
-    "src": "/images/b1/B1-Sunny-Interior-2.jpg",
+    "src": "/images/b1/B1-Interior-White-2.jpg",
+    "alt": "Vue du plateau avec deux grandes fenêtres donnant sur le quartier.",
+    "caption": "La lumière naturelle",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "src": "/images/b1/B1-Interior-White-3.jpg",
     "alt": "Vue du plateau avec fenêtres à droite et portes vertes à gauche.",
-    "caption": "Le plateau, côté fenêtres",
-    "width": 1936,
-    "height": 1296
+    "caption": "Le plateau",
+    "width": 1536,
+    "height": 1024
   },
   {
-    "src": "/images/b1/B1-Sunny-Interior-3.jpg",
+    "src": "/images/b1/B1-Interior-White-4.jpg",
     "alt": "Vue du plateau avec fenêtres à gauche et portes vertes à droite.",
     "caption": "Un espace lumineux et ouvert",
-    "width": 1936,
-    "height": 1296
-  },
-  {
-    "src": "/images/b1/B1-Sunny-Interior-4.jpg",
-    "alt": "Vue intérieure du plateau le long des baies vitrées.",
-    "caption": "La lumière naturelle",
-    "width": 1936,
-    "height": 1296
-  },
-  {
-    "src": "/images/b1/B1-Sunny-Interior-5.jpg",
-    "alt": "Vue verticale du plateau, avec fenêtres à droite et plafond à structure apparente.",
-    "caption": "Le plateau",
-    "width": 1512,
-    "height": 2016
+    "width": 1536,
+    "height": 1024
   },
   {
     "src": "/images/b1/B1-Sunny-Exterior-1.jpg",
