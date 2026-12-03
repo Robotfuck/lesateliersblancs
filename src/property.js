@@ -26,7 +26,8 @@ export const property = {
   ],
   financialTerms: [
     { label: "Type de bail", value: "Bail commercial 3/6/9 ans" },
-    { label: "Loyer", value: "180 € HT HC / m² / an" },
+    { label: "Loyer", value: "230 € HT HC / m² / an" },
+    { label: "Franchise de loyer", value: "Négociable selon le projet du preneur" },
     { label: "Régime fiscal", value: "TVA" },
     { label: "Indexation", value: "Annuelle selon l’indice ILAT" },
     { label: "Paiement", value: "Trimestriel d’avance" },
