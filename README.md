@@ -45,7 +45,7 @@ Full domain instructions: [DEPLOYMENT.md](DEPLOYMENT.md).
 - `public/images/`: the visitor-facing site-plan excerpt and actual floor plan.
 - The build copies every image from `assets/b1/` to `dist/images/b1/` and fails if the gallery omits any source photograph or lists an obsolete image.
 
-Current owner copy takes priority over older notes: charges are 41 € HT/m²/year; private PMR sanitary facilities, reversible air conditioning and ERP category 5 are stated in the supplied new copy. Previously supplied technical terms retained: VAT, annual ILAT indexation and separate office tax at 5.95 € HT/m²/year according to use. Property tax remains unconfirmed. Parking count remains unspecified.
+Current owner copy takes priority over older notes: charges are 31 € HT/m²/year excluding private electricity; private PMR sanitary facilities, reversible air conditioning and ERP category 5 are stated in the supplied new copy. Previously supplied technical terms retained: VAT, annual ILAT indexation and separate office tax at 5.95 € HT/m²/year according to use. Property tax remains unconfirmed. Parking count remains unspecified.
 
 Contact addresses are reproduced exactly as supplied, including `constance.diderot@me.com` (Diderot in the address, Disderot in the name). No message is sent by the website: mail links open the visitor's email app. The Google Maps iframe loads automatically as the map section approaches the viewport; Google may receive connection data when it loads. No analytics or enquiry storage is installed.
 

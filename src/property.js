@@ -26,7 +26,7 @@ export const property = {
   ],
   financialTerms: [
     { label: "Type de bail", value: "Bail commercial 3/6/9 ans" },
-    { label: "Loyer", value: "230 € HT HC / m² / an" },
+    { label: "Loyer", value: "220 € HT HC / m² / an" },
     { label: "Franchise de loyer", value: "Négociable selon le projet du preneur" },
     { label: "Régime fiscal", value: "TVA" },
     { label: "Indexation", value: "Annuelle selon l’indice ILAT" },
@@ -34,7 +34,7 @@ export const property = {
     { label: "Dépôt de garantie", value: "3 mois de loyer HT HC" },
     { label: "Taxe annuelle sur les bureaux", value: "5,95 € HT / m² / an, selon l’utilisation" },
     { label: "Stationnement", value: "1 080 € HT / place / an ; nombre de places à préciser" },
-    { label: "Charges locatives", value: "41 € HT / m² / an" },
+    { label: "Charges locatives", value: "31 € HT / m² / an ; électricité privative non comprise" },
   ],
   location: {
     googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=19%20Rue%20de%20la%20Gare%2C%2094230%20Cachan",
